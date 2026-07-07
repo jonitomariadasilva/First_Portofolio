@@ -1,0 +1,528 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+    outline: none;
+    border: none;
+    box-sizing: border-box;
+}
+
+img {
+    width: 100%;
+    display: flex;
+}
+
+
+#bg-video {
+    filter: blur(10px);
+    transform: scale(1.2);
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+
+body{
+    font-family: 'Poppins', sans-serif;
+}
+
+nav {
+    display: flex;
+    background-color: var(--second);
+    justify-content: space-between;
+    padding: 1rem 2rem;
+    flex-wrap: wrap;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    background-color: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    box-shadow: inset 0 0 8px 1px rgba(255, 255, 255, 0.3);
+    padding: 1rem, 2rem;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+nav div img {
+    width: 50px;
+}
+
+nav ul {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    list-style: none;
+}
+
+
+nav ul li a {
+    display: inline-block;
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: 600;
+    transform: scale(1);
+    transition: all 0.3s ease;
+}
+
+nav ul li a:hover {
+    transform: scale(1.1);
+    color: rgb(255, 255, 255);
+}
+
+.menu-icon {
+    transform: scale(1);
+    transition: all 0.3s ease-in-out;
+    display: none;
+    font-size: 30px;
+    color: #ffffff;
+}
+
+.menu-icon:hover {
+    transform: scale(1.2);
+}
+
+.btn {
+    cursor: pointer;
+    width: 150px;
+    height: 50px;
+    color: #fff;
+    background-color: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(0);
+    border-radius: 100px;
+    border: 3px solid rgba(255, 255, 255, 0.3);
+    box-shadow: inset 0 0 8px 1px rgba(255, 255, 255, 0.3);
+    transform: scale(1);
+    transition: all 0.3s ease;
+    font-weight: 600;
+    font-size: 20px;
+}
+
+.btn:hover {
+    transform: scale(1.1);
+    transition: all 0.3s ease-in-out;
+}
+
+.container{
+    max-width: 1200px;
+    margin: auto;
+    padding: 7rem 2rem;
+}
+
+.blur{
+    position: absolute;
+    box-shadow: 0 0 1000px 50px #1d4ed8;
+    z-index: -100;
+}
+
+header{
+    position: relative;
+    padding-top: 2rem;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    align-items: center;
+    gap: 2rem;
+}
+
+header .content h4{
+    margin-bottom: 1rem;
+    color: #ccc;
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+header .content h1{
+    color: #fff;
+    margin-bottom: 1rem;
+    font-size: 3rem;
+    font-weight: 700;
+    line-height: 4rem;
+}
+
+header .content h1 span{
+    -webkit-text-fill-color: transparent;
+    -webkit-text-stroke: 1px #fff;
+}
+
+header .content p{
+    margin-bottom: 2rem;
+    color: #ccc;
+}
+
+header .image{
+    position: relative;
+}
+
+header .image::before{
+    content: "o";
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 38rem;
+    font-weight: 400;
+    line-height: 20rem;
+    color: #1d4ed8;
+    opacity: 0.2;
+    z-index: -100;
+}
+
+header .image img{
+    max-width: 600px;
+    margin: auto;
+}
+
+section .header{
+    margin-bottom: 1rem;
+    color: #fff;
+    text-align: center;
+    font-size: 2.25rem;
+    font-weight: 600;
+}
+
+.features{
+    margin-top: 4rem;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+}
+
+.features .card{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    cursor: pointer;
+    padding: 1rem;
+    background-color: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    box-shadow: inset 0 0 8px 1px rgba(255, 255, 255, 0.3);
+    border-radius: 20px;
+    transform: scale(1);
+    transition: all 0.3s ease;
+}
+
+.features .card:hover{
+    transform: scale(1.1);
+}
+
+.features .card span{
+    display: inline-block;
+    background-color: #ea00ff;
+    padding: 2px 9px;
+    margin-bottom: 1rem;
+    font-size: 1.75rem;
+    color: #fff;
+    border-radius: 5px;
+}
+
+.features .card h4{
+    margin-bottom: 0.5rem;
+    color: #fff;
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+.features .card p{
+    color: #ccc;
+    margin-bottom: 1rem;
+}
+
+.features .card a{
+    flex-direction: column-reverse;
+    color: #ebebeb;
+    transition: all 0.3s ease;
+}
+
+.features .card a:hover{
+    color: #fff;
+}
+
+.sub-header{
+    max-width: 600px;
+    margin: auto;
+    text-align: center;
+    color: #ccc;
+}
+
+.pricing{
+    margin-top: 4rem;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+}
+
+.pricing1{
+    margin-top: 4rem;
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 2rem;
+}
+
+.pricing1 .card{
+    padding: 3rem 2rem;
+    display: flex;
+    flex-direction: column;
+    background-color: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    box-shadow: inset 0 0 8px 1px rgba(255, 255, 255, 0.3);
+    border-radius: 40px;
+    transform: scale(1);
+    transition: all 0.3s ease;
+}
+
+.pricing1 .card:hover{
+    transform: scale(1.02);
+}
+
+.pricing1 .card .content{
+    flex: 1;
+    margin-bottom: 2rem;
+}
+
+.pricing1 .card h4{
+    margin-bottom: 1rem;
+    color: #fff;
+    font-size: 1.2rem;
+    font-weight: 500;
+}
+
+
+.pricing1 .card h3{
+    color: #fff;
+    padding-bottom: 1rem;
+    margin-bottom: 2rem;
+    font-size: 2rem;
+    font-weight: 600;
+    border-bottom: 2px dashed #fff;
+}
+
+.pricing1 .card p{
+    color: #fff;
+    margin-bottom: 0.75rem;
+}
+
+.pricing1 .card p i{
+    color: #ccc;
+    font-size: 1.2rem;
+    margin-right: 0.3rem;
+}
+
+/* Card shape Join now*/
+.pricing .card{
+    padding: 3rem 2rem;
+    display: flex;
+    flex-direction: column;
+    background-color: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    box-shadow: inset 0 0 8px 1px rgba(255, 255, 255, 0.3);
+    border-radius: 40px;
+    transform: scale(1);
+    transition: all 0.3s ease;
+}
+
+.pricing .card:hover{
+    transform: scale(1.02);
+}
+
+.pricing .card .content{
+    flex: 1;
+    margin-bottom: 2rem;
+}
+
+.pricing .card h4{
+    margin-bottom: 1rem;
+    color: #fff;
+    font-size: 1.2rem;
+    font-weight: 500;
+}
+
+
+.pricing .card h3{
+    color: #fff;
+    padding-bottom: 1rem;
+    margin-bottom: 2rem;
+    font-size: 2rem;
+    font-weight: 600;
+    border-bottom: 2px dashed #fff;
+}
+
+.pricing .card p{
+    color: #fff;
+    margin-bottom: 0.75rem;
+}
+
+.pricing .card p i{
+    color: #ccc;
+    font-size: 1.2rem;
+    margin-right: 0.3rem;
+}
+
+/*Join now*/
+.pricing .card button{
+    cursor: pointer;
+    background-color: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    box-shadow: inset 0 0 8px 1px rgba(255, 255, 255, 0.3);
+    padding: 10px, 10px, 16px, 10px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 100px;
+    transform: scale(1);
+    transition: all 0.3s ease;
+}
+
+/*Join now hover*/
+.pricing .card button:hover{
+    transform: scale(1.1);
+}
+
+footer{
+    position: relative;
+    display: grid;
+    grid-template-columns: 400px repeat(3, 1fr);
+    gap: 2rem;
+}
+
+footer .column .logo{
+    max-width: 100px;
+    margin-bottom: 2rem;
+}
+
+footer .column p{
+    color: #ccc;
+    margin-bottom: 2rem;
+}
+
+footer .column .socials{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+footer .column .socials a{
+    color: #ccc;
+    border: 1px solid #ccc;
+    padding: 5px 10px;
+    font-size: 1.25rem;
+    border-radius: 100%;
+    transition: all 0.3s ease;
+}
+
+footer .column .socials a:hover{
+    color: #fff;
+    background-color: #BEBEBE;
+}
+
+footer .column h4{
+    cursor: pointer;
+    color: #fff;
+    margin-bottom: 2rem;
+    font-size: 1.2rem;
+    font-weight: 500;
+}
+
+footer .column > a{
+    cursor: pointer;
+    display: block;
+    color: #ccc;
+    margin-bottom: 1rem;
+    transition: all 0.3s ease;
+}
+
+/*Footer hover*/
+footer .column > a:hover{
+    color: #ffffff;
+}
+
+.copyright{
+    max-width: 1200px;
+    margin: auto;
+    padding: 1rem;
+    color: #fff;
+    font-size: 0.8rem;
+    text-align: center;
+}
+
+
+@media (width < 900px){
+    header{
+        grid-template-columns: repeat(1, 1fr);
+    }
+    nav {
+        flex-wrap: wrap;
+        position: fixed;
+        width: 100%;
+        top: 0;
+        left: 0;
+        z-index: 1000;
+        background-color: rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(10px);
+        box-shadow: inset 0 0 8px 1px rgba(255, 255, 255, 0.3);
+        padding: 1rem, 2rem;
+        border: 1px solid rgba(255, 255, 255, 0.3);
+        transform: scale(1);
+        transition: all 0.3s ease;
+    }
+
+    .menu-icon {
+        display: flex; /* Munculkan ikon hamburger di mobile */
+        align-items: center;
+        cursor: pointer;
+    }
+
+    /* 1. Sembunyikan ul secara default di mobile */
+    nav ul {
+        cursor: pointer;
+        display: none; 
+        flex-direction: column;
+        width: 100%;
+        gap: 1rem; /* Jarak antar menu di mobile agak dirapatkan */
+        padding-top: 1rem;
+    }
+
+    /* 2. Saat class 'active' ditambahkan oleh JavaScript, munculkan kembali */
+    nav ul.active {
+        display: flex;
+    }
+    .menu-icon {
+        display: flex;
+        align-items: center;
+    }
+    header .image{
+        grid-area: 1/1/2/2;
+    }
+    .features{
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .pricing{
+        grid-template-columns: repeat(2, 1fr);
+    }
+    footer{
+        grid-template-columns: 1fr 200px;
+    }
+}
+
+@media (width < 720px){
+    header .image::before{
+        display: none;
+    }
+    .features{
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    .pricing{
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    footer{
+        row-gap: 0px;
+        grid-template-columns: 1fr;
+    }
+}
